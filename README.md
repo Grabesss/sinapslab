@@ -1,10 +1,10 @@
-# SinapsLab — Ücretsiz Bilişsel Antrenman Laboratuvarı
+﻿# SinapsLab — Ücretsiz Bilişsel Antrenman Laboratuvarı
 
 YZM301 — Yazılım Mühendisliği Gerçekleme ve Test **Ödev 2 (Lumosity)** kapsamında, [`seyyah/challenge1/lumosity-feedbacks.md`](https://github.com/seyyah/challenge1/blob/main/lumosity-feedbacks.md) dosyasındaki gerçek kullanıcı şikâyetlerinden yola çıkılarak geliştirilen özgün bilişsel egzersiz uygulaması.
 
 - **Canlı Uygulama (GitHub Pages):** `https://grabesss.github.io/sinapslab/`
 - **GitHub Repo:** `https://github.com/Grabesss/sinapslab`
-- **Demo Video:** *(yerel kayıt: `demo-video/sinapslab-demo.webm`)*
+- **Demo Video:** https://youtu.be/1IO5JHCN1sw
 
 ## Kullanıcı Geri Bildirimlerinden Doğan Çözümler
 | Gerçek Lumosity Şikâyeti | SinapsLab Çözümü |

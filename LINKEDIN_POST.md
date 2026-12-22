@@ -1,4 +1,4 @@
-# LinkedIn Paylaşım Taslağı — Ödev 2: SinapsLab
+﻿# LinkedIn Paylaşım Taslağı — Ödev 2: SinapsLab
 
 Dr. Nurettin Şenyer hocamızın **YZM301** dersinde sorduğu *"Yapay zekâ bilmediğin bir alanda bile uygulama üretebiliyorsa kod bilmek neden hâlâ önemli?"* sorusuna gerçek kullanıcı yorumlarını inceleyerek yanıt aradım.
 
@@ -9,7 +9,7 @@ Dr. Nurettin Şenyer hocamızın **YZM301** dersinde sorduğu *"Yapay zekâ bilm
 - **Testle güvence:** Vitest birim testleri + 6 oyunun tamamını oynayıp kalıcılığı doğrulayan Playwright E2E testi.
 
 Bağlantılar:
-- 🎬 Demo Video: `[YouTube linkini buraya ekle]`
+- 🎬 Demo Video: https://youtu.be/1IO5JHCN1sw
 - 🌐 Canlı Uygulama: `https://grabesss.github.io/sinapslab/`
 - 💻 Kaynak Kod: `https://github.com/Grabesss/sinapslab`
 
